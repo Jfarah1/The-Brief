@@ -1,11 +1,11 @@
 {
-  "as_of": "2026-11-25 close (Brent/WTI Jan settle via Xinhua/The Star; S&P/Nasdaq AP tables via La Nacion; 10y Treasury par curve). Bitcoin/Ethereum at 12:18 UTC Nov 27 via CoinGecko. Fed funds 3.75-4.00. Brent ~96-97 ICE early Nov 27 (Trading Economics CFD, not a settle).",
-  "brent": 94.61,
-  "wti": 83.68,
-  "sp500": 7182.78,
-  "nasdaq": 23585.8,
-  "bitcoin": 61600,
-  "ethereum": 1721,
-  "us10y": 4.85,
+  "as_of": "2026-11-27 close (Brent/WTI Jan settle via EnergyNow/Business Recorder; S&P/Nasdaq via JBizNews; 10y Treasury par curve 4.94). Bitcoin/Ethereum at 12:16 UTC Nov 30 via CoinGecko. Fed funds 3.75-4.00.",
+  "brent": 95.44,
+  "wti": 83.08,
+  "sp500": 7297.49,
+  "nasdaq": 24129.5,
+  "bitcoin": 59277,
+  "ethereum": 1651,
+  "us10y": 4.94,
   "fed_funds": "3.75-4.00"
 }

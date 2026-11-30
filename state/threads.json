@@ -1,100 +1,92 @@
 {
-  "updated": "2026-11-27",
+  "updated": "2026-11-30",
   "threads": [
     {
       "id": "iran-war",
       "title": "Iran war",
       "began": "2026-02-28",
       "status": "developing",
-      "latest": "Day 273 (Nov 27). Blockade/standoff phase; no announced resumption of US strikes (MEE). Trump Thanksgiving: 'victory at hand'; would 'absolutely hit Pickaxe Mountain' if acting again. IRGC claims 2 tankers mined near Khasab Nov 25-26 (unverified). IDF's Defrin: ready to strike 'on our own'; Mossad chief favors, IDF chief prefers joint. Araghchi: Qatar/Pakistan mediation, 'some ideas'. Iran truckers strike 5th day; Pezeshkian 'we have no money'.",
-      "next": "Mediation; Israeli decision; CR cutoff; Jan 3"
+      "latest": "Day 276 (Nov 30). Trump to Axios Nov 29: Israel should not strike until new govt formed, no green light for Netanyahu, chem weapons not imminent. Netanyahu office denies pushing Eisenkot for immediate strike. IRGC claims 3 tankers mined Nov 29 ('unauthorised' routes); Araghchi: 2-day Hormuz reopening offer on table, no progress. Rezaei to CNN threatens US data centers.",
+      "next": "Israeli govt; Qatar mediation; CR cutoff"
     },
     {
       "id": "saudi-houthi",
       "title": "Saudi-Houthi war",
       "began": "2026-07",
       "status": "escalating",
-      "latest": "Nov 26 projectile hit Aramco Jazan refinery, 1 Nepalese worker killed, units halted (Saudi energy ministry; coalition blamed Houthis). NASA imagery: smoke over Ras Tanura after Nov 25 attack, no Aramco damage statement. Houthis claim Jeddah/Jazan port hits; minor Jazan damage confirmed. Houthis ~60 km from Aden; UN 364k displaced. Egypt, Pakistan, Turkey, Syria sending support.",
-      "next": "Saudi ports; Aden; Aramco damage"
+      "latest": "Nov 30 coalition says 16 targets hit in Sanaa/Saada/Amran incl Saada leadership HQ. Alimi Nov 29 vows to fight until Houthis defeated. Maliki: Aden 'red line'. Al-Akhbar: Houthis weigh strikes on Saudi telecoms/power/LNG (unconfirmed). Soufan: offensive within striking distance of Aden.",
+      "next": "Aden; Saudi gas/power plants"
     },
     {
       "id": "energy-crisis",
       "title": "Energy / diesel crisis",
       "began": "2026-03",
-      "status": "escalating",
-      "latest": "Nov 25 Brent Jan 94.61 (+3.5%), WTI 83.68 (+2.0%). Brent ~96-97 on ICE early Nov 27, first weekly gain in 4 wks; ~-20% for November. EIA crude +1.1M bbl (3rd build).",
-      "next": "OPEC+ Nov 29; Brent Jan expiry Nov 30"
+      "status": "developing",
+      "latest": "Nov 27 Brent 95.44 (-1.2% day, ~+3% wk, first Nov weekly gain), WTI 83.08. OPEC+ Nov 29 deferred 2027 quotas to June 6 ministerial; Q1 targets unchanged; capacity review by end-March; Iraq rejects ~4.92M estimate, claims 5.2M.",
+      "next": "Brent Jan expiry Nov 30; June 6"
     },
     {
       "id": "ukraine-peace",
       "title": "Ukraine war / peace track",
       "began": "2025",
       "status": "developing",
-      "latest": "Nov 25 Trump-Rutte Mar-a-Lago joint statement on 'Russia avoiding' widening war; Nov 26 Trump Truth Social version 'Russia and Ukraine'. Peskov blames Kyiv for widening. EU summit Nov 26-27 failed on EUR45bn loan (Fico won't join, Babis); to Dec 17-18. Zelensky warns mass energy strike; no Pentagon decision on ~60 Patriots. Nov 26 bodies exchange 250 for 22; big swap undated. Poland eastern no-fly zone.",
-      "next": "Mass strike; Patriots; NATO FMs Dec 2; EU Dec 17-18"
+      "latest": "Nov 28-29 ~140 drones, 101 downed (ISW); 3 killed; Russia claims Kolomiytsi. Nov 29-30 substations hit in 6 regions. Zelensky Nov 29 orders ministers to chase undelivered interceptors; intel says Russia stockpiling missiles. No new talks; no Patriot decision.",
+      "next": "Mass strike; NATO FMs Dec 2; EU Dec 17-18"
     },
     {
       "id": "fed-labor",
       "title": "Fed / inflation",
       "began": "2026-09",
       "status": "escalating",
-      "latest": "Oct core PCE 3.3% (3.2% exp); 3-mo annualized core 3.6% (Capital Economics). Dec hike fully priced (CME). Beige Book Nov 25: 8 of 12 districts slight/moderate growth, hiring hesitancy, moderate prices. 10y 4.85 Nov 25, 2y 4.61. S&P 7,182.78, Nasdaq 23,585.80, Dow 50,182.95 Nov 25. BTC ETFs -$453M Nov 25, record ~$5.4B Nov outflow; BTC ~61.6k Nov 27.",
-      "next": "FOMC Dec 8-9"
-    },
-    {
-      "id": "midterms",
-      "title": "US midterms",
-      "began": "2026",
-      "status": "resolved",
-      "latest": "Resolved Nov 23-24 (Alaska, NC certified). Nothing new Nov 25-27; DOJ probe continues.",
-      "next": "Alaska recount Nov 28, contest Dec 3; probe"
+      "latest": "Nov 27 S&P 7,297.49 (+1.6%), Nasdaq 24,129.50 (+2.3%), best week in months (~+5.6%/+6.7%) but Nov down. 10y 4.94 (+9bp). FedWatch ~99% Dec 25bp hike; Waller wants 50 absent Jan signal. BTC ETF -$389M Nov 27, 8th day, record -$5.78B Nov; BTC ~59.3k Nov 30.",
+      "next": "Dec 4 jobs (~90k exp); FOMC Dec 8-9"
     },
     {
       "id": "scotus-ot2026",
       "title": "SCOTUS October Term 2026",
       "began": "2026-10-05",
       "status": "developing",
-      "latest": "No SCOTUS orders Nov 25-27. Dec 2 one-hour argument Khaya v. Cook County / Grant v. Higgins incl mootness. Arch: DOJ seeking 4th Cir stay, no ruling; VVA moved Nov 25 to withdraw pro-arch amicus; Chutkan TRO to Dec 3.",
-      "next": "Nov 30 sitting; Dec 2 args; Dec 3 TRO; Dec 4 conf"
+      "latest": "Quiet Nov 27-30. December sitting opens Nov 30. Dec 2 Khaya/Grant assault-weapons argument. Arch: no 4th Cir stay ruling found; Chutkan TRO to Dec 3.",
+      "next": "Dec 2 args; Dec 3 TRO; Dec 4 conf"
     },
     {
       "id": "us-ai-policy",
       "title": "US AI policy",
       "began": "2026-10-04",
       "status": "developing",
-      "latest": "Bessent's 10-day deadline passed Nov 25 with no public Nvidia answer (TECHi). NVDA -3.9% Nov 25. ANT ~IPO price $83 Nov 25 after early -8%. Huang House interview Dec 1 date unconfirmed. NGA AI principles Nov 22.",
-      "next": "Huang House/Senate Banking; Treasury"
+      "latest": "Huang closed-door before House Foreign Affairs/Intel/China select Dec 1; GC Teter Dec 2; public Senate Banking Dec 3 (AFP). Proposals: 18-month Blackwell ban to China; chip location tracking. Lutnick hearing Dec 10. Trump: Huang not a threat.",
+      "next": "Dec 1-3 hearings; Dec 10 Lutnick"
     },
     {
       "id": "amoris-review",
       "title": "Leo's health / pontificate",
       "began": "2026-10",
       "status": "developing",
-      "latest": "Quiet Nov 25-27: audience 'no room for resignation' in building peace; Nov 26 addresses to interreligious and DSSUI dicasteries, USG/UISG. No health news.",
-      "next": "Advent Nov 29; Dec 2 audience"
+      "latest": "Nov 29 Advent Angelus: call for concrete peace steps; daily Rosary for peace. No health news, no documents.",
+      "next": "Dec 2 audience"
     },
     {
       "id": "israel-election",
       "title": "Israeli election",
       "began": "2026-10",
       "status": "developing",
-      "latest": "Nov 26 Yashar-Democrats coalition deal (4 portfolios incl expanded national security). Yisrael Beytenu signed; Bennett not. Eisenkot may swear in next week. Ch12: term-limit bill unlikely to advance. Likud officials expect govt without them.",
-      "next": "Bennett; UTJ/Shas; Dec 6 mandate"
+      "latest": "Eisenkot rejected Netanyahu rotation; unity talks collapsed. Nov 29 Bennett-Eisenkot met Herzliya, no deal; Bennett wants to see Yashar-UTJ draft deal first. Haaretz: deal possible Nov 30. Bloc 48 seats. Bennett reportedly consulted UAE.",
+      "next": "Bennett signature; Dec 6 (+14 days possible)"
     },
     {
       "id": "us-china-russia",
       "title": "US-China-Russia summitry",
       "began": "2026-11-13",
       "status": "developing",
-      "latest": "Nov 25 USTR 301 findings on 14 economies (Mexico, Norway deferred): Vietnam 35%, India 25%, China/Singapore 20%, 5 SE Asian 18%, EU/Japan/Korea/Switzerland/Taiwan 15%. Comments Jan 5, hearings Jan 25. MOFCOM: 'unilateralism', reserves measures. Vietnam, Japan, Korea, EU, India object.",
-      "next": "Taiwan elections Nov 28; Jan 5; Jan 10 truce"
+      "latest": "Taiwan Nov 28 local elections: DPP ~10 of 22 (double 2022), retook Taichung; KMT Chiang Wan-an held Taipei ~54-46 over Puma Shen. Nuclear referendum passed. TAO: 'reunification' inevitable; MAC urges pragmatism. 301 tariffs: comments Jan 5.",
+      "next": "Jan 5; Jan 10 truce; Jan 25"
     },
     {
       "id": "dem-leadership",
       "title": "Senate Democratic leadership",
       "began": "2026-11",
       "status": "developing",
-      "latest": "Nov 25 Warner endorsed Schumer (17th per WaPo); Sen.-elect Troy Jackson (ME) endorsed Van Hollen (filibuster, M4A). Van Hollen public ~5, camp claims 15+.",
+      "latest": "Pre-vote counts: 99chambers 19 Schumer / 7 VH; Drop Site 16/9; Kalshi ~93% Schumer (Sat). 29 of 56 needed.",
       "next": "Dec 1 vote"
     },
     {
@@ -102,7 +94,7 @@
       "title": "Oversight fight",
       "began": "2026-11-09",
       "status": "developing",
-      "latest": "Schiff replied Nov 25 by letter/video, urged Reitz withdraw; no DOJ follow-up found. DOJ filed correction, apologized to House GC Berry ('inadvertent misunderstanding'); Berry to release emails.",
+      "latest": "Nothing new Nov 27-30.",
       "next": "Berry emails; January"
     },
     {
@@ -110,15 +102,15 @@
       "title": "Government funding / White House-Congress",
       "began": "2026-11-20",
       "status": "developing",
-      "latest": "No CR text or new anomalies over holiday. Collins/Thune open to Iran war cutoff; Kaine group language finalized. RS: 80% of Dems want war ended now.",
-      "next": "Nov 30 return; Dec 11"
+      "latest": "Congress back Nov 30, no CR text. None of 12 FY27 bills through both chambers. Thune open to Kaine language talks but wants munitions replenishment; Collins exploring munitions-only language. $350B defense request. House this week: stock-trading measure, permitting overhaul.",
+      "next": "CR text; Dec 11"
     },
     {
       "id": "trump-legal",
       "title": "Trump legal cases",
       "began": "2026-11-23",
       "status": "developing",
-      "latest": "No SDNY ruling yet on removal after 2nd Cir remand.",
+      "latest": "No SDNY ruling found Nov 27-30.",
       "next": "SDNY ruling"
     },
     {
@@ -126,8 +118,16 @@
       "title": "Federal death penalty push",
       "began": "2026-11-23",
       "status": "developing",
-      "latest": "Memo published in Federal Register Nov 27 (2026-24236). No DOJ capital notices reported.",
+      "latest": "No DOJ capital notices reported Nov 27-30.",
       "next": "DOJ capital notices"
+    },
+    {
+      "id": "spain-election",
+      "title": "Spain election",
+      "began": "2026-10-05",
+      "status": "new",
+      "latest": "Nov 29: PP 132, Vox 52 (+19), PSOE 116; PP+Vox 184 > 176. Turnout ~80%. Feijoo needs Vox for investiture; Sanchez resignation as party leader unconfirmed.",
+      "next": "Investiture; PP-Vox terms"
     }
   ]
 }
