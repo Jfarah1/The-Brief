@@ -1,108 +1,108 @@
 {
-  "updated": "2026-11-30",
+  "updated": "2026-12-02",
   "threads": [
     {
       "id": "iran-war",
       "title": "Iran war",
       "began": "2026-02-28",
-      "status": "developing",
-      "latest": "Day 276 (Nov 30). Trump to Axios Nov 29: Israel should not strike until new govt formed, no green light for Netanyahu, chem weapons not imminent. Netanyahu office denies pushing Eisenkot for immediate strike. IRGC claims 3 tankers mined Nov 29 ('unauthorised' routes); Araghchi: 2-day Hormuz reopening offer on table, no progress. Rezaei to CNN threatens US data centers.",
-      "next": "Israeli govt; Qatar mediation; CR cutoff"
+      "status": "escalating",
+      "latest": "Day 278 (Dec 2). Trump Dec 1 Oval Office: 'don't need an agreement', blockade stays 'as long as we need', okay if Congress denies more money. Ghalibaf: blockade 'a form of war', Hormuz shut until lifted; IRGC navy says counter-blockade plans soon. IRGC claims more tanker mine hits (unverified; UKMTO no alerts; US official says false). Araghchi met Qatari mediators NY Nov 30. Oil +~5% Dec 1.",
+      "next": "IRGC counter-blockade; Qatar channel"
     },
     {
       "id": "saudi-houthi",
       "title": "Saudi-Houthi war",
       "began": "2026-07",
       "status": "escalating",
-      "latest": "Nov 30 coalition says 16 targets hit in Sanaa/Saada/Amran incl Saada leadership HQ. Alimi Nov 29 vows to fight until Houthis defeated. Maliki: Aden 'red line'. Al-Akhbar: Houthis weigh strikes on Saudi telecoms/power/LNG (unconfirmed). Soufan: offensive within striking distance of Aden.",
-      "next": "Aden; Saudi gas/power plants"
+      "latest": "AFP: Houthi missiles killed 60 Yemeni soldiers, 150+ wounded at Saudi-border base; Riyadh silent. Houthis 60-80 km from Aden. Maliki: Aden red line, UN process possible.",
+      "next": "Aden; Saudi energy sites"
     },
     {
       "id": "energy-crisis",
       "title": "Energy / diesel crisis",
       "began": "2026-03",
       "status": "developing",
-      "latest": "Nov 27 Brent 95.44 (-1.2% day, ~+3% wk, first Nov weekly gain), WTI 83.08. OPEC+ Nov 29 deferred 2027 quotas to June 6 ministerial; Q1 targets unchanged; capacity review by end-March; Iraq rejects ~4.92M estimate, claims 5.2M.",
-      "next": "Brent Jan expiry Nov 30; June 6"
+      "latest": "Dec 1 Feb Brent 94.79 (+4.8%), Jan WTI 86.41 (+4.9%) on Trump no-deal remark and tanker claims. Jan Brent expired Nov 30.",
+      "next": "June 6 OPEC+"
     },
     {
       "id": "ukraine-peace",
       "title": "Ukraine war / peace track",
       "began": "2025",
-      "status": "developing",
-      "latest": "Nov 28-29 ~140 drones, 101 downed (ISW); 3 killed; Russia claims Kolomiytsi. Nov 29-30 substations hit in 6 regions. Zelensky Nov 29 orders ministers to chase undelivered interceptors; intel says Russia stockpiling missiles. No new talks; no Patriot decision.",
-      "next": "Mass strike; NATO FMs Dec 2; EU Dec 17-18"
+      "status": "escalating",
+      "latest": "Dec 1 daytime Kyiv barrage (36 cruise, 4 ballistic, ~100 drones per Zelensky): 5 killed, 50-60+ injured. Witkoff/Kushner classified SFRC briefing Dec 1: Kushner says Russia wants settlement, US asked Putin for ceasefire; bipartisan pushback. NATO FMs Dec 2 split on Poland intercept request.",
+      "next": "NATO Dec 2; EU Dec 17-18"
     },
     {
       "id": "fed-labor",
       "title": "Fed / inflation",
       "began": "2026-09",
       "status": "escalating",
-      "latest": "Nov 27 S&P 7,297.49 (+1.6%), Nasdaq 24,129.50 (+2.3%), best week in months (~+5.6%/+6.7%) but Nov down. 10y 4.94 (+9bp). FedWatch ~99% Dec 25bp hike; Waller wants 50 absent Jan signal. BTC ETF -$389M Nov 27, 8th day, record -$5.78B Nov; BTC ~59.3k Nov 30.",
-      "next": "Dec 4 jobs (~90k exp); FOMC Dec 8-9"
+      "latest": "Dec 1 ISM mfg 55.4 (new orders 56.9, prices 70.2). 10y 5.05% (+12bp). S&P 7,404.20, Nasdaq 24,800.05 (3rd up day). FedWatch ~91% 25bp / 9% 50bp Dec 9. BTC ~60.0k Dec 2.",
+      "next": "Dec 4 jobs; FOMC Dec 8-9"
     },
     {
       "id": "scotus-ot2026",
       "title": "SCOTUS October Term 2026",
       "began": "2026-10-05",
       "status": "developing",
-      "latest": "Quiet Nov 27-30. December sitting opens Nov 30. Dec 2 Khaya/Grant assault-weapons argument. Arch: no 4th Cir stay ruling found; Chutkan TRO to Dec 3.",
-      "next": "Dec 2 args; Dec 3 TRO; Dec 4 conf"
+      "latest": "Dec 2 Khaya v Cook County / Grant v Higgins AR-15 argument. Hasan execution postponed. Columbus judge denied ICE courthouse arrests bid. Chutkan arch TRO to Dec 3.",
+      "next": "Dec 3 TRO; Dec 4 conf; June ruling"
     },
     {
       "id": "us-ai-policy",
       "title": "US AI policy",
       "began": "2026-10-04",
       "status": "developing",
-      "latest": "Huang closed-door before House Foreign Affairs/Intel/China select Dec 1; GC Teter Dec 2; public Senate Banking Dec 3 (AFP). Proposals: 18-month Blackwell ban to China; chip location tracking. Lutnick hearing Dec 10. Trump: Huang not a threat.",
-      "next": "Dec 1-3 hearings; Dec 10 Lutnick"
+      "latest": "Dec 1 Huang ~11h closed-door w/ HFAC + China select (Intel dropped). Denies knowingly selling to diverters; Mast/Moolenaar unsatisfied; CNBC: lawmakers say he acknowledged some diversion. Nvidia adds location tracking, CCO. Lutnick backed out of Senate Banking; Scott may compel. Mast expects chip export language in NDAA. Anthropic Nov 30 delayed next pretraining to Jan, called for binding rules.",
+      "next": "Teter Dec 2; Huang Senate Banking Dec 3; NDAA"
     },
     {
       "id": "amoris-review",
       "title": "Leo's health / pontificate",
       "began": "2026-10",
       "status": "developing",
-      "latest": "Nov 29 Advent Angelus: call for concrete peace steps; daily Rosary for peace. No health news, no documents.",
-      "next": "Dec 2 audience"
+      "latest": "Dec 1 DDF Gravis vulneris (approved Nov 25): SSPX appeals inadmissible; SSPX lacks faculties for confession/marriage. Nov 30: extraordinary consistory Feb 22-25.",
+      "next": "SSPX response; Feb 22-25"
     },
     {
       "id": "israel-election",
       "title": "Israeli election",
       "began": "2026-10",
       "status": "developing",
-      "latest": "Eisenkot rejected Netanyahu rotation; unity talks collapsed. Nov 29 Bennett-Eisenkot met Herzliya, no deal; Bennett wants to see Yashar-UTJ draft deal first. Haaretz: deal possible Nov 30. Bloc 48 seats. Bennett reportedly consulted UAE.",
-      "next": "Bennett signature; Dec 6 (+14 days possible)"
+      "latest": "Dec 1 Yashar signed coalition deal with Bennett's B'Yachad (portfolios disputed; may hinge on UTJ). Bloc 48 seats; minority govt hinted. Eisenkot-Trump 30-min call. Netanyahu: Arab-backed govt 'end of the Jewish state'.",
+      "next": "UTJ deal; Dec 6 (+14 days)"
     },
     {
       "id": "us-china-russia",
       "title": "US-China-Russia summitry",
       "began": "2026-11-13",
       "status": "developing",
-      "latest": "Taiwan Nov 28 local elections: DPP ~10 of 22 (double 2022), retook Taichung; KMT Chiang Wan-an held Taipei ~54-46 over Puma Shen. Nuclear referendum passed. TAO: 'reunification' inevitable; MAC urges pragmatism. 301 tariffs: comments Jan 5.",
-      "next": "Jan 5; Jan 10 truce; Jan 25"
+      "latest": "State/DHS/USTR advisory warns US firms on six Chinese State Council decrees. Kim Jong Un state visit to China. 301 comments Jan 5.",
+      "next": "Jan 5; Jan 10 truce"
     },
     {
       "id": "dem-leadership",
       "title": "Senate Democratic leadership",
       "began": "2026-11",
-      "status": "developing",
-      "latest": "Pre-vote counts: 99chambers 19 Schumer / 7 VH; Drop Site 16/9; Kalshi ~93% Schumer (Sat). 29 of 56 needed.",
-      "next": "Dec 1 vote"
+      "status": "resolved",
+      "latest": "Dec 1: Schumer beat Van Hollen 38-12 secret ballot; 4 voted neither (WaPo). Schumer: caucus will discuss filibuster, no commitment.",
+      "next": "Filibuster talks"
     },
     {
       "id": "oversight-fight",
       "title": "Oversight fight",
       "began": "2026-11-09",
       "status": "developing",
-      "latest": "Nothing new Nov 27-30.",
-      "next": "Berry emails; January"
+      "latest": "Nothing new Nov 30-Dec 2. Dems plan Kushner conflict probes in January.",
+      "next": "January"
     },
     {
       "id": "funding-dec11",
       "title": "Government funding / White House-Congress",
       "began": "2026-11-20",
       "status": "developing",
-      "latest": "Congress back Nov 30, no CR text. None of 12 FY27 bills through both chambers. Thune open to Kaine language talks but wants munitions replenishment; Collins exploring munitions-only language. $350B defense request. House this week: stock-trading measure, permitting overhaul.",
+      "latest": "Duckworth/Kaine/Merkley draft bars CR funds for offensive ops vs Iran (self-defense/evac exempt), not yet formal Dem position. Collins open to 'reasonable restrictions'; wants MilCon-VA, Leg Branch, maybe Ag full-year + CR possibly to March. Cole dismisses limits; Bennet no on any CR with Iran money.",
       "next": "CR text; Dec 11"
     },
     {
@@ -110,7 +110,7 @@
       "title": "Trump legal cases",
       "began": "2026-11-23",
       "status": "developing",
-      "latest": "No SDNY ruling found Nov 27-30.",
+      "latest": "No SDNY ruling found Nov 30-Dec 2.",
       "next": "SDNY ruling"
     },
     {
@@ -118,16 +118,24 @@
       "title": "Federal death penalty push",
       "began": "2026-11-23",
       "status": "developing",
-      "latest": "No DOJ capital notices reported Nov 27-30.",
+      "latest": "Judge postponed Dec 3 Hasan execution; challenge due June 1, 2027.",
       "next": "DOJ capital notices"
     },
     {
       "id": "spain-election",
       "title": "Spain election",
       "began": "2026-10-05",
-      "status": "new",
-      "latest": "Nov 29: PP 132, Vox 52 (+19), PSOE 116; PP+Vox 184 > 176. Turnout ~80%. Feijoo needs Vox for investiture; Sanchez resignation as party leader unconfirmed.",
+      "status": "developing",
+      "latest": "No investiture news found Nov 30-Dec 2.",
       "next": "Investiture; PP-Vox terms"
+    },
+    {
+      "id": "permitting",
+      "title": "Permitting overhaul (BAAJA, H.R. 2347)",
+      "began": "2026-11-19",
+      "status": "new",
+      "latest": "Senate 62-33 Nov 19; House 249-176 Dec 1 (46 D yes). To Trump, who says he will sign; no date.",
+      "next": "Signature; lawsuits"
     }
   ]
 }
