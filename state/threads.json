@@ -1,44 +1,44 @@
 {
-  "updated": "2026-12-02",
+  "updated": "2026-12-04",
   "threads": [
     {
       "id": "iran-war",
       "title": "Iran war",
       "began": "2026-02-28",
       "status": "escalating",
-      "latest": "Day 278 (Dec 2). Trump Dec 1 Oval Office: 'don't need an agreement', blockade stays 'as long as we need', okay if Congress denies more money. Ghalibaf: blockade 'a form of war', Hormuz shut until lifted; IRGC navy says counter-blockade plans soon. IRGC claims more tanker mine hits (unverified; UKMTO no alerts; US official says false). Araghchi met Qatari mediators NY Nov 30. Oil +~5% Dec 1.",
-      "next": "IRGC counter-blockade; Qatar channel"
+      "latest": "Day 280 (Dec 4). IRGC Navy (Mohammadi, via Fars): states aiding blockade treated 'as a network'; IRGC claims 3 more tanker mine hits near Khasab/Musandam (unverified). CENTCOM: 163 vessels turned back. NYT: US striking Iranian air-defense/missile sites ~every other day; Pentagon says mostly inaccurate. Rubio: no need for military action now. Trump Dec 3-4: Israeli strikes after new govt 'would certainly make sense'. Iran tells UNSC blockade unlawful.",
+      "next": "Israeli govt; UKMTO; Gulf states"
     },
     {
       "id": "saudi-houthi",
       "title": "Saudi-Houthi war",
       "began": "2026-07",
       "status": "escalating",
-      "latest": "AFP: Houthi missiles killed 60 Yemeni soldiers, 150+ wounded at Saudi-border base; Riyadh silent. Houthis 60-80 km from Aden. Maliki: Aden red line, UN process possible.",
-      "next": "Aden; Saudi energy sites"
+      "latest": "Dec 2-3 Houthi cruise missile at Riyadh intercepted, debris hit office tower, 4 hurt (SPA). 4 Syrian officers incl. navy chief died at Saudi base: Syrian officials say Houthi strike, Riyadh/Damascus say accident; Houthis claim it. Houthis ~60 km from Aden; ceasefire offer via Oman.",
+      "next": "Oman channel; Aden"
     },
     {
       "id": "energy-crisis",
       "title": "Energy / diesel crisis",
       "began": "2026-03",
       "status": "developing",
-      "latest": "Dec 1 Feb Brent 94.79 (+4.8%), Jan WTI 86.41 (+4.9%) on Trump no-deal remark and tanker claims. Jan Brent expired Nov 30.",
-      "next": "June 6 OPEC+"
+      "latest": "Dec 3 Brent Feb 92.94 (-2.5%), WTI Jan 84.36 (-3.0%) on US inventories/record output.",
+      "next": "OPEC+; Hormuz"
     },
     {
       "id": "ukraine-peace",
       "title": "Ukraine war / peace track",
       "began": "2025",
       "status": "escalating",
-      "latest": "Dec 1 daytime Kyiv barrage (36 cruise, 4 ballistic, ~100 drones per Zelensky): 5 killed, 50-60+ injured. Witkoff/Kushner classified SFRC briefing Dec 1: Kushner says Russia wants settlement, US asked Putin for ceasefire; bipartisan pushback. NATO FMs Dec 2 split on Poland intercept request.",
-      "next": "NATO Dec 2; EU Dec 17-18"
+      "latest": "Daylight strikes on Kyiv Dec 1-3: Opera, medical library, German Embassy (Dec 2, 10 killed), Obolon mall (Dec 3, 5+). Meduza: 20+ dead in Kyiv over 3 days. NATO FMs Dec 2: no consensus on Poland intercept request; Rubio: US 'recalibrating'. Witkoff/Kushner met UK/FR/DE NSAs Dec 3; no Russia round set.",
+      "next": "EU Dec 17-18; talks date"
     },
     {
       "id": "fed-labor",
       "title": "Fed / inflation",
       "began": "2026-09",
       "status": "escalating",
-      "latest": "Dec 1 ISM mfg 55.4 (new orders 56.9, prices 70.2). 10y 5.05% (+12bp). S&P 7,404.20, Nasdaq 24,800.05 (3rd up day). FedWatch ~91% 25bp / 9% 50bp Dec 9. BTC ~60.0k Dec 2.",
+      "latest": "Dec 3: claims 181k (lowest since 1969); ISM services 55.8. 10y 5.08%. S&P 7,405.98, Nasdaq 24,773.02. FedWatch 91.5% 25bp / 8.5% 50bp Dec 9. BTC ~51.2k Dec 4 after NSA advisory. WSJ: OpenAI revenue ~$50bn, 20% below target; Nasdaq futures -2% Dec 4.",
       "next": "Dec 4 jobs; FOMC Dec 8-9"
     },
     {
@@ -46,32 +46,32 @@
       "title": "SCOTUS October Term 2026",
       "began": "2026-10-05",
       "status": "developing",
-      "latest": "Dec 2 Khaya v Cook County / Grant v Higgins AR-15 argument. Hasan execution postponed. Columbus judge denied ICE courthouse arrests bid. Chutkan arch TRO to Dec 3.",
-      "next": "Dec 3 TRO; Dec 4 conf; June ruling"
+      "latest": "Dec 2 AR-15 argument: Court divided, Roberts/Barrett swing. Dec 3 declined to block Maine school vaccine rule. Chutkan PIs blocking Arlington arch late Dec 3. Md. judge bars warrantless ICE arrests; Colo. judge halts ICE detention center.",
+      "next": "Dec 7 orders; Dec 8-9 args; June ruling"
     },
     {
       "id": "us-ai-policy",
       "title": "US AI policy",
       "began": "2026-10-04",
-      "status": "developing",
-      "latest": "Dec 1 Huang ~11h closed-door w/ HFAC + China select (Intel dropped). Denies knowingly selling to diverters; Mast/Moolenaar unsatisfied; CNBC: lawmakers say he acknowledged some diversion. Nvidia adds location tracking, CCO. Lutnick backed out of Senate Banking; Scott may compel. Mast expects chip export language in NDAA. Anthropic Nov 30 delayed next pretraining to Jan, called for binding rules.",
-      "next": "Teter Dec 2; Huang Senate Banking Dec 3; NDAA"
+      "status": "escalating",
+      "latest": "Dec 2 Teter ~9h House interview (Mast: contradicted Huang). Dec 3 Huang at Senate Banking: admits one diversion case, affairs with Alice Huang and an Nvidia employee; 'terrible' about A800s in Chinese satellite used by IRGC. Committee authorized Lutnick subpoena if he skips Dec 17. Chip bills pushed for NDAA, no text.",
+      "next": "House Intel Dec 9; Lutnick Dec 17; NDAA"
     },
     {
       "id": "amoris-review",
       "title": "Leo's health / pontificate",
       "began": "2026-10",
       "status": "developing",
-      "latest": "Dec 1 DDF Gravis vulneris (approved Nov 25): SSPX appeals inadmissible; SSPX lacks faculties for confession/marriage. Nov 30: extraordinary consistory Feb 22-25.",
-      "next": "SSPX response; Feb 22-25"
+      "latest": "Dec 3 SSPX General House: ruling 'grieves us but does not trouble us'; keeps state of necessity, tells faithful to keep using its priests. Pillar: canonists doubt faculty revocation. Consistory Feb 22-25.",
+      "next": "Vatican reply; Feb 22-25"
     },
     {
       "id": "israel-election",
       "title": "Israeli election",
       "began": "2026-10",
       "status": "developing",
-      "latest": "Dec 1 Yashar signed coalition deal with Bennett's B'Yachad (portfolios disputed; may hinge on UTJ). Bloc 48 seats; minority govt hinted. Eisenkot-Trump 30-min call. Netanyahu: Arab-backed govt 'end of the Jewish state'.",
-      "next": "UTJ deal; Dec 6 (+14 days)"
+      "latest": "Dec 2 Bennett won't back govt relying on Joint List; Dec 3 all six B'Yachad MKs broke with him and kept talks with Eisenkot (Terner for finance). Yashar-UTJ draft framework pending rabbis' approval. Bloc eyes swearing-in Dec 7.",
+      "next": "Dec 6 deadline; rabbis"
     },
     {
       "id": "us-china-russia",
@@ -82,19 +82,11 @@
       "next": "Jan 5; Jan 10 truce"
     },
     {
-      "id": "dem-leadership",
-      "title": "Senate Democratic leadership",
-      "began": "2026-11",
-      "status": "resolved",
-      "latest": "Dec 1: Schumer beat Van Hollen 38-12 secret ballot; 4 voted neither (WaPo). Schumer: caucus will discuss filibuster, no commitment.",
-      "next": "Filibuster talks"
-    },
-    {
       "id": "oversight-fight",
       "title": "Oversight fight",
       "began": "2026-11-09",
       "status": "developing",
-      "latest": "Nothing new Nov 30-Dec 2. Dems plan Kushner conflict probes in January.",
+      "latest": "Nothing new Dec 2-4.",
       "next": "January"
     },
     {
@@ -102,15 +94,15 @@
       "title": "Government funding / White House-Congress",
       "began": "2026-11-20",
       "status": "developing",
-      "latest": "Duckworth/Kaine/Merkley draft bars CR funds for offensive ops vs Iran (self-defense/evac exempt), not yet formal Dem position. Collins open to 'reasonable restrictions'; wants MilCon-VA, Leg Branch, maybe Ag full-year + CR possibly to March. Cole dismisses limits; Bennet no on any CR with Iran money.",
-      "next": "CR text; Dec 11"
+      "latest": "Duckworth/Kaine/Merkley amendment filed Dec 1. Dec 3: Duckworth 'not that far apart'; Thune wants text this weekend, may attach NDAA/farm bill; one-week CR fallback. Cole: nothing Trump won't sign. WH wants $5B Golden Dome, $21B+ subs.",
+      "next": "Text this weekend; Dec 11"
     },
     {
       "id": "trump-legal",
       "title": "Trump legal cases",
       "began": "2026-11-23",
       "status": "developing",
-      "latest": "No SDNY ruling found Nov 30-Dec 2.",
+      "latest": "Nothing new Dec 2-4 on hush-money removal (Judge Liman).",
       "next": "SDNY ruling"
     },
     {
@@ -118,24 +110,32 @@
       "title": "Federal death penalty push",
       "began": "2026-11-23",
       "status": "developing",
-      "latest": "Judge postponed Dec 3 Hasan execution; challenge due June 1, 2027.",
-      "next": "DOJ capital notices"
+      "latest": "Dec 2 10th Cir. vacated Hasan stay; Army reset execution Sat Dec 5 1pm Fort Hood. Emergency SCOTUS application pending; DOJ opposes.",
+      "next": "SCOTUS order; Dec 5"
     },
     {
       "id": "spain-election",
       "title": "Spain election",
       "began": "2026-10-05",
       "status": "developing",
-      "latest": "No investiture news found Nov 30-Dec 2.",
-      "next": "Investiture; PP-Vox terms"
+      "latest": "PP seeks quick investiture and detailed pact with Vox; Cortes convene Dec 23, vote likely January.",
+      "next": "Investiture"
     },
     {
       "id": "permitting",
       "title": "Permitting overhaul (BAAJA, H.R. 2347)",
       "began": "2026-11-19",
+      "status": "resolved",
+      "latest": "Signed into law Dec 3.",
+      "next": "Lawsuits; CEQ guidance"
+    },
+    {
+      "id": "ai-crypto-nsa",
+      "title": "AI cryptanalysis / NSA advisory",
+      "began": "2026-11-30",
       "status": "new",
-      "latest": "Senate 62-33 Nov 19; House 249-176 Dec 1 (46 D yes). To Trump, who says he will sign; no date.",
-      "next": "Signature; lawsuits"
+      "latest": "Nov 30 Anthropic lattice papers (theoretical). Dec 2 NSA advisory: immediate PQC move; NSA-CISA-ONCD: frontier AI firms disclosed discoveries affecting some crypto, no immediate widespread threat. 8 tech firms back guidance. Dec 3 BTC below $51k (lowest since Aug 2024); Strategy -15%. Bitcoin Core PQ proposals by end Jan.",
+      "next": "Algorithms named?; Bitcoin proposals Jan"
     }
   ]
 }
