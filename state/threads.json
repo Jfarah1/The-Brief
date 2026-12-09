@@ -1,28 +1,28 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-09",
   "threads": [
     {
       "id": "iran-war",
       "title": "Iran war",
       "began": "2026-02-28",
       "status": "escalating",
-      "latest": "Day 283 (Dec 7). US F-16 downed near Hormuz, CENTCOM prelim: hit by another US aircraft, pilot rescued. Dec 6 US disabled LPG tanker Fogas (166 redirected, 7 disabled since July). IRGC claims 5 tankers exploded east of Hormuz Dec 5 (unverified); Indian tanker hit off UAE. Araghchi at Doha Forum: Hormuz could reopen in 2 days if demands met. Vance in contact with Qatari mediators.",
-      "next": "Israeli govt; F-16 findings"
+      "latest": "Day 285 (Dec 9). Dec 7 Qatari LNG tanker Umm Salal hit off Khasab; Qatar blames Iran, letters to UNSC; Tasnim source calls accusation unacceptable. Iran claims tankers hit mines. Vance: threat doesn't justify major combat. Bessent: Iran to lose all oil income by end-Dec; new Treasury sanctions. Navy: 14 suicides/124 attempts in 9 carrier groups in 2026. UNSC met 11-2 on Iran nuclear.",
+      "next": "Israel vote Dec 10; Tehran FIR Dec 13"
     },
     {
       "id": "saudi-houthi",
       "title": "Saudi-Houthi war",
       "began": "2026-07",
       "status": "escalating",
-      "latest": "Dec 6 Houthi drone hit Riyadh's Faisaliah Tower (minor damage). Dec 5 coalition strikes on Sanaa oil station. No Oman/Aden update.",
-      "next": "Oman channel; Aden"
+      "latest": "Dec 9 early: Houthi missile hit Riyadh Kingdom Tower, 13 injured; 2 BMs intercepted. Dec 7-8 drone hit Khamis Mushait gas station (4 hurt).",
+      "next": "Coalition response; Oman"
     },
     {
       "id": "energy-crisis",
       "title": "Energy / diesel crisis",
       "began": "2026-03",
       "status": "developing",
-      "latest": "Dec 4 Brent Feb 91.63 (-1.4%), WTI Jan 83.15 (-1.4%) on jobs loss/inventories.",
+      "latest": "Dec 8 Brent Feb 90.75 (+~1%), WTI Jan 82.29 after 4 down days.",
       "next": "OPEC+; Hormuz"
     },
     {
@@ -30,56 +30,56 @@
       "title": "Ukraine war / peace track",
       "began": "2025",
       "status": "escalating",
-      "latest": "Dec 4 attack 123 drones/25 cruise missiles; Kyiv ballistic strike 2+ dead. Dec 6-7 Zaporizhzhia 29 hurt. Witkoff/Kushner virtual meeting with Europeans: 'fully aligned'. Peskov (TASS): format may be pointless. 38 lawmakers asked Trump to remove Witkoff.",
-      "next": "EU Dec 17-18; talks date"
+      "latest": "Dec 8-9 attacks killed 4, injured 41; Chernivtsi strikes near Romania. Trump threatens aid cutoff/troop pullout if shutdown; Pentagon prepping Ukraine support halt in lapse. Tillis: 'disgusting'. Zelensky not invited to G20; Lavrov attending. No talks date.",
+      "next": "Dec 11; EU Dec 17-18; G20"
     },
     {
       "id": "fed-labor",
       "title": "Fed / inflation",
       "began": "2026-09",
       "status": "developing",
-      "latest": "Nov payrolls -6k (exp +90k), revisions -78k, UR 4.0%, wages +3.0% y/y. Dec 4: S&P 7,297.07, Nasdaq 24,186.78, 10y 5.01%. Hike ~93-95% priced Dec 9. CPI Dec 10.",
-      "next": "FOMC Dec 9; CPI Dec 10"
+      "latest": "Dec 9 FOMC: 25bp hike to 4.00-4.25 ~95% priced; Waller/Logan possible 50bp dissents. Dec 8 S&P 7,257.08, Nasdaq 24,026.11, 10y 5.01%.",
+      "next": "Decision outcome; CPI Dec 10"
     },
     {
       "id": "scotus-ot2026",
       "title": "SCOTUS October Term 2026",
       "began": "2026-10-05",
       "status": "developing",
-      "latest": "Dec 8 RNC v. Mi Familia Vota (Arizona citizenship laws); Dec 9 DHS v. D.V.D. Dec 7 orders not yet posted at build. Va. judge declined to block repro-rights amendment certification Dec 4.",
-      "next": "Dec 8-9 args; June rulings"
+      "latest": "Dec 8 RNC v. Mi Familia Vota argued: conservatives receptive to proof-of-citizenship; more skepticism on 90-day purges. Dec 7 orders: 3 GVRs, no major grants. D.V.D. argued Dec 9.",
+      "next": "D.V.D. recap; June rulings"
     },
     {
       "id": "us-ai-policy",
       "title": "US AI policy",
       "began": "2026-10-04",
       "status": "escalating",
-      "latest": "Dec 4 Nvidia filed NT 10-Q: material weaknesses ('tone at the top'), probe covers Huang/Megaspeed, Puri, export controls; NVDA -7.8%. Grace period to Dec 9. No news on House Intel session.",
-      "next": "10-Q Dec 9; Lutnick Dec 17; NDAA"
+      "latest": "Dec 8 FY27 NDAA text (H.R. 11244): Chip Security Act, AI-chip license requirement for countries of concern, anti-distillation, tool controls. Rules Dec 9. Nvidia 10-Q not on EDGAR as of Dec 8; due Dec 9. Huang House Intel Dec 10. Microsoft asked Congress for AI safety law in H1 2027.",
+      "next": "House floor; 10-Q; Huang Dec 10; Lutnick Dec 17"
     },
     {
       "id": "amoris-review",
       "title": "Leo's health / pontificate",
       "began": "2026-10",
       "status": "developing",
-      "latest": "No new SSPX developments Dec 4-7. Leo visited Sant'Eligio parish Dec 6.",
-      "next": "Vatican reply; Feb 22-25"
+      "latest": "Dec 8 Immaculate Conception: Angelus and Spanish Steps prayer for peace. No SSPX news.",
+      "next": "Feb 22-25"
     },
     {
       "id": "israel-election",
       "title": "Israeli election",
       "began": "2026-10",
       "status": "developing",
-      "latest": "Dec 6 Eisenkot told Herzog he formed a govt (Yashar incl. 6 ex-Bennett MKs, Yesh Atid, Yisrael Beiteinu, Democrats); minority 46-48 seats, outside support Ra'am/Joint List. Confidence vote by ~Dec 13, likely Wed/Thu. No UTJ deal. Kahana + 2 Yashar MKs object.",
-      "next": "Confidence vote"
+      "latest": "Confidence vote set Thu Dec 10 2pm Israel time, pending Arrangements Committee; no UTJ deal (Asher threatens bloc no; Rabbi Lando says keep talking). Peretz/Bennett/Sharabi risks.",
+      "next": "Dec 10 vote"
     },
     {
       "id": "us-china-russia",
       "title": "US-China-Russia summitry",
       "began": "2026-11-13",
       "status": "developing",
-      "latest": "Nothing new Dec 4-7. G20 at Doral is Dec 14-15 (corrected).",
-      "next": "G20 Dec 14-15; Jan 5; Jan 10"
+      "latest": "Lavrov to attend G20 at Doral Dec 14-15; China objected to NDAA chip provisions.",
+      "next": "G20 Dec 14-15; Jan 10"
     },
     {
       "id": "oversight-fight",
@@ -94,8 +94,8 @@
       "title": "Government funding / White House-Congress",
       "began": "2026-11-20",
       "status": "developing",
-      "latest": "No text found as of Dec 7 morning. Vehicle: Ukraine shell bill (cloture filed Dec 3); may carry NDAA, farm bill. GOP opposes blockade limits; Duckworth will oppose CR without her language. One-week stopgap fallback.",
-      "next": "Text; cloture vote; Dec 11"
+      "latest": "Dec 7 Senate procedural vote postponed. Dec 8 House released 205-page CR to Mar 19 2027 (MilCon-VA, leg branch full-year; no Iran limits), DeLauro backs; House vote Dec 9. Thune wants package w/ NDAA, farm bill, FISA 702, war $; calls blockade limits 'a bridge too far'. Kaine: 'shouting distance'.",
+      "next": "House vote Dec 9; Senate; Dec 11"
     },
     {
       "id": "trump-legal",
@@ -118,32 +118,24 @@
       "title": "Spain election",
       "began": "2026-10-05",
       "status": "developing",
-      "latest": "Feijoo: investiture before Jan 6 'muy dificil'; wants PP-Vox programme pact before Dec 23; vote likely Jan 4-11.",
+      "latest": "No update Dec 7-9.",
       "next": "Dec 23; investiture"
-    },
-    {
-      "id": "permitting",
-      "title": "Permitting overhaul (BAAJA, H.R. 2347)",
-      "began": "2026-11-19",
-      "status": "resolved",
-      "latest": "Signed into law Dec 3. No news Dec 4-7.",
-      "next": "Lawsuits; CEQ guidance"
     },
     {
       "id": "ai-crypto-nsa",
       "title": "AI cryptanalysis / NSA advisory",
       "began": "2026-11-30",
       "status": "developing",
-      "latest": "BTC fell below $49k Dec 4 (>$1bn liquidations); ~$47.4k Dec 7. No congressional reaction found.",
+      "latest": "BTC ~$48.6k Dec 9. No congressional reaction found.",
       "next": "Bitcoin proposals Jan"
     },
     {
       "id": "pakistan-reko-diq",
       "title": "Pakistan: Reko Diq attack / India tension",
       "began": "2026-12-05",
-      "status": "new",
-      "latest": "Dec 5 BLF car bomb at Barrick's Reko Diq mine: 7 civilians + 1 soldier killed; Barrick suspends ops. Naqvi blames RAW; India: baseless.",
-      "next": "Barrick restart; retaliation"
+      "status": "developing",
+      "latest": "No update Dec 7-9.",
+      "next": "Barrick restart"
     }
   ]
 }
