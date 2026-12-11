@@ -1,11 +1,11 @@
 {
-  "as_of": "2026-12-08 close (Brent Feb / WTI Jan settle via DTN; S&P/Nasdaq/10y via CEO Economy). Bitcoin/Ethereum at 12:16 UTC Dec 9 via CoinGecko. Fed funds 3.75-4.00 (decision Dec 9 1 PM CT).",
-  "brent": 90.75,
-  "wti": 82.29,
-  "sp500": 7257.08,
-  "nasdaq": 24026.11,
-  "bitcoin": 48641,
-  "ethereum": 1444.27,
-  "us10y": 5.01,
-  "fed_funds": "3.75-4.00"
+  "as_of": "2026-12-10 close (Brent Feb via AP/Nation Thailand; WTI Jan via Nation Thailand; S&P/Nasdaq via AP; 10y Treasury official CMT). Bitcoin/Ethereum at 12:16 UTC Dec 11 via CoinGecko. Fed funds 4.00-4.25 (raised Dec 9).",
+  "brent": 90.18,
+  "wti": 81.91,
+  "sp500": 7046.57,
+  "nasdaq": 23334.34,
+  "bitcoin": 46848,
+  "ethereum": 1456.01,
+  "us10y": 4.93,
+  "fed_funds": "4.00-4.25"
 }
