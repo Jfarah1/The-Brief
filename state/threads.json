@@ -1,140 +1,132 @@
 {
-  "updated": "2026-12-18",
+  "updated": "2026-12-25",
   "threads": [
     {
       "id": "iran-war",
       "title": "Iran war",
       "began": "2026-02-28",
-      "status": "escalating",
-      "latest": "Day 294 (Dec 18). Dec 13 IRGC claims mine hits on US-escorted tankers (CENTCOM: false). Dec 14-15 Rezaei: forces ordered to break blockade in stages; 7 written conditions. Dec 16 IRGC 'new phase' at Hormuz; Ocean Loyalty hit off Fujairah; Lilac sank off Djibouti. Dec 17 record 8+ tankers hit in 24h; Brent +4% to 89.66. USS Bush extended again. Dec 18 Qatar PM: mediation continues. No Duckworth vote (Barrasso objected Dec 11).",
-      "next": "Trump-Eisenkot Mar-a-Lago Dec 22; Jan 3 Dem war-powers push"
+      "status": "developing",
+      "latest": "Day 301 (Dec 25). Dec 18 Berlin 8 FMs demand end to attacks. Dec 20 tanker+bulker hit; car bomb kills chemist Shahrabi Farahani near Tehran. Dec 21 Dhi Qar drone kills KH commander + 3 Quds officers (US officials: US did it); Rezaei vows revenge. Dec 21-23 IRGC mine claims (CENTCOM denies). Dec 22 LNG carrier Al Shamal hit; Mar-a-Lago: Trump 'no immediate plan at all'; joint strategy committee. Dec 23 Eisenkot CW warning; oil -3%. IMO 173 incidents, 30 seafarers dead. NDAA died over war limits.",
+      "next": "Iran revenge; Jan 1 Hormuz ban on Israel-calling ships; Jan 3 war-powers push"
     },
     {
       "id": "saudi-houthi",
       "title": "Saudi-Houthi war",
       "began": "2026-07",
       "status": "escalating",
-      "latest": "Dec 11/15 missiles at Riyadh intercepted; coalition widened strikes (Hodeidah, Sanaa, Taiz, Ibb, al-Jawf, Saada); Dec 17 Ras Issa port, Sanaa market hit; Grundberg urges de-escalation.",
-      "next": "UN effort; Bab al-Mandab shipping"
+      "latest": "Dec 19 Houthis claim Jazan power stations, urge Saudi port evacuations; Saudi strikes Sanaa (7 killed); Taiz siege. Dec 20 Jazan port jetty hit, Filipino worker killed; Jeddah gas facility hit. Dec 22 Aramco HQ/Uthmaniyah claim (unconfirmed).",
+      "next": "Red Sea ports; UN"
     },
     {
       "id": "energy-crisis",
       "title": "Energy / oil",
       "began": "2026-03",
       "status": "developing",
-      "latest": "Brent Dec 11 -6% to 84.77 (IEA 2027 surplus ~2.5 mb/d); Dec 15 low 83.17; Dec 17 89.66 on tanker attacks. OPEC+ next decision June 6, 2027.",
-      "next": "Hormuz; EIA weekly"
+      "latest": "Brent ~$94 Dec 22, fell >3% Dec 23 on Trump 'no immediate plan'; Dec 24 settle 90.80 (Feb). Gulf exports nearly prewar (CNBC). Iran oil min: restore output in 48h if blockade lifted. QatarEnergy LNG force majeure to May 2027.",
+      "next": "Hormuz; Jan 1 ban"
     },
     {
       "id": "ukraine-peace",
       "title": "Ukraine war / peace track",
       "began": "2025",
       "status": "developing",
-      "latest": "Dec 11 Trump announced 3,404-prisoner swap (handovers Dec 15-16, Gomel). Dec 14 Russia announced three 48h holiday truces (~Dec 24, Dec 31, Jan 6; dates disputed). Dec 15 Trump: Putin wants a deal, Zelensky doesn't; Zelensky: 'nonsense'. Dec 16 EU deferred EUR45bn loan to late Jan. Dec 17 EU sanctions package. Dec 18 Ukraine/Moldova opened final EU clusters; Kerch Bridge hit.",
-      "next": "Dec 24 truce; EU loan late Jan"
+      "latest": "Dec 18 & 20 Kerch Bridge hit. Dec 22-23 barrage (~30 ballistic), 14+ killed, 330k Kyiv without power. US-brokered 48h truce 2101 GMT Dec 23 - Dec 25; mutual violation claims Dec 24 (no missiles). Leo-Zelensky call Dec 23. Prisoner swap prepared.",
+      "next": "Dec 31-Jan 1 and Jan 6-7 truces; EU loan late Jan"
     },
     {
       "id": "fed-labor",
       "title": "Fed / inflation",
       "began": "2026-09",
       "status": "developing",
-      "latest": "Fed funds 4.00-4.25 (Dec 9). Nov PPI core +0.4% (Dec 15); retail sales flat (Dec 16). Williams, Hammack hawkish; Goolsbee, Bowman cautious. Dow erased 2026 gain Dec 15; Nasdaq +4.1% Dec 17. 10y 4.99%. Jan hike odds ~80%. Cook removal hearing Dec 14, no decision.",
-      "next": "PCE Dec 23; minutes ~Dec 30; FOMC Jan 26-27"
+      "latest": "Nov PCE 3.8% y/y, core 3.4% (highest since Nov 2023); Q3 GDP 4.3% (Dec 23). 10y first close >5% Dec 21 (5.02), 5.04 Dec 24. Jan hike odds ~85%. S&P +3.3% wk to 7430.93. Cook: Hassett report 'sometime soon'; Trump would 'like to' fire her.",
+      "next": "Minutes Dec 30; jobs Jan 8; CPI ~Jan 13; FOMC Jan 26-27"
     },
     {
       "id": "scotus-ot2026",
       "title": "SCOTUS October Term 2026",
       "began": "2026-10-05",
       "status": "developing",
-      "latest": "Dec 11 Kagan admin stay on Venezuela TPS (response due Dec 18 noon ET); Dec 11 grants Vacancies Act (acting USAs), HISA. Dec 14 denied Ten Commandments cases. Dec 15 denied trans-athlete application (Alito, Thomas dissent). Dec 16 granted US v. Carroll and NJ magazine ban; vacated Alabama map ruling (Jackson dissent).",
-      "next": "TPS order; Jan 8 opinions; Jan 11 sitting"
+      "latest": "Quiet week: no orders after Dec 16. TPS (26A841) fully briefed: response Dec 18, SG reply Dec 21; Kagan admin stay holds. Only pending Trump emergency app (6 this term vs 27 in 24-25).",
+      "next": "TPS order; January sitting"
     },
     {
       "id": "us-ai-policy",
       "title": "US AI policy",
       "began": "2026-10-04",
       "status": "escalating",
-      "latest": "NDAA (chip limits) rule failed 212-216 Dec 15; suspension failed Dec 16; unlikely this Congress. Dec 11 NSPM-19 AI cybersecurity. Dec 16 RI/KY/NM/NH sued OpenAI, Anthropic, Google, Meta, SpaceX + Chinese labs (abnormally dangerous activity). Dec 17 Lutnick Senate Banking: blamed Bessent/Greer; 127k H200 licenses to China. Dec 16 report: Anthropic in talks for ~$17B chip debt; Nvidia +11.9% Dec 17.",
-      "next": "Nvidia board testimony by Jan 29; AI suit PI hearing; Jan 3 Congress"
+      "latest": "Export Controls Modernization Act (S. 6088): Senate UC Dec 20, House 331-0 Dec 21 (Blackwell ban to China, location tracking, distillation ban, $1.2M penalties). Trump Dec 24: 'not going to do a veto'. China threatens retaliation. NDAA dead. State AI suit (D.R.I.) no hearing date.",
+      "next": "Law ~Jan 1 without signature; Nvidia board testimony Jan 29"
     },
     {
       "id": "fisa-702",
       "title": "FISA 702",
       "began": "2026-12-10",
-      "status": "developing",
-      "latest": "House passed clean extension to June 17, 2027, 333-88 Dec 16; Sen. Lee vows to obstruct.",
-      "next": "Senate action"
+      "status": "resolved",
+      "latest": "Senate passed extension to June 17, 2027, 73-25 Dec 20 after Lee deal (declassify FISC order, Judgment Fund accounting, DNI certify in 45 days). Signature unconfirmed Dec 25.",
+      "next": "Certifications early Feb; June 17"
     },
     {
       "id": "epstein-files",
       "title": "Epstein Files Transparency Act II",
       "began": "2026-12-01",
-      "status": "resolved",
-      "latest": "Trump vetoed Dec 16; overridden Dec 17 (House 415-5, Senate 98-1). Law. Blanche: DOJ will challenge parts in court.",
-      "next": "DOJ court challenge; first suits"
+      "status": "developing",
+      "latest": "Law after Dec 17 override. Suits: McGee (D.D.C.), class action on survivor names, Oklahoma AG; California threatens. Blanche: penalty provisions unconstitutional; no DOJ challenge filed as of Dec 25.",
+      "next": "DOJ challenge; suits"
     },
     {
       "id": "amoris-review",
       "title": "Leo's pontificate",
       "began": "2026-10",
       "status": "developing",
-      "latest": "Dec 13 first 7 cardinals named (Hicks, Ulrich, Iannone, Imbamba, Moth, Kutlesa, Tesfaye); consistory Feb 22. Dec 14 Parolin called Iran's president; Dec 16 Leo called Herzog on Gaza. Patriarch successions pending.",
-      "next": "Christmas; Jan 1 peace message; Feb 22"
+      "latest": "Dec 21 Curia address (unity, abuse); Tagle new dean. Dec 23 Zelensky call. Dec 24 Midnight Mass, no conflicts named. Dec 25 Urbi et Orbi: Ukraine, Gaza, Sudan; Iran unnamed.",
+      "next": "Jan 1 peace message; Feb 22 consistory"
     },
     {
       "id": "israel-govt",
       "title": "Israel: Eisenkot government",
       "began": "2026-12-10",
       "status": "developing",
-      "latest": "Dec 14 Oct 7 state inquiry approved; Bekaa strikes. Dec 15 AG powers restored 59-40. Three overhaul laws repealed. 3,000+ settlement units advanced Dec 16. Right-wing protests (Ayalon Dec 12).",
-      "next": "Mar-a-Lago Dec 22; Likud rally Dec 19"
+      "latest": "Dec 19 biggest pro-Netanyahu rally (43 police hurt, 45 arrested). Dec 22 Mar-a-Lago: Trump says Netanyahu 'trying to sabotage'; floated ending $3.8bn aid; southern Syria handback; Saudi normalization 'very close'.",
+      "next": "Dec 26 rally"
     },
     {
       "id": "us-china-russia",
       "title": "US-China-Russia summitry",
       "began": "2026-11-13",
       "status": "developing",
-      "latest": "G20 Doral Dec 14-15: Doral Declaration (no climate/Ukraine/tariffs), Brazil refused. Trump-Xi dinner Dec 15, no truce extension; MOFCOM Dec 17 'work to extend'. Taiwan readout disputed by State Dept.",
-      "next": "Jan 10 truce expiry"
-    },
-    {
-      "id": "funding-dec11",
-      "title": "Government funding",
-      "began": "2026-11-20",
-      "status": "resolved",
-      "latest": "Senate passed CR 82-14 Dec 11; signed Dec 12; funds to Mar 19, 2027.",
-      "next": "Mar 19"
+      "latest": "Dec 23 Bessent/Greer extend Busan truce to July 10, 2027. China's matching steps unconfirmed. Chip bill retaliation threat.",
+      "next": "July 10; MOFCOM"
     },
     {
       "id": "trump-legal",
       "title": "Trump legal cases / DOJ prosecutions",
       "began": "2026-11-23",
       "status": "developing",
-      "latest": "Dec 11 grand jury no-billed Comey leak charge; Dec 14 McFadden dismissed; Dec 15 Faruqui rebuked DOJ, hearing Dec 18. Dec 16 SCOTUS granted US v. Carroll (Westfall). Hush-money removal: nothing new.",
-      "next": "Faruqui hearing Dec 18; Carroll argument"
+      "latest": "Dec 18 Faruqui declined contempt vs AUSA Farahnak but warned of 'more serious consequences'. Comey NC '8647' case pending MTD. Carroll petition no action.",
+      "next": "NC motion; Carroll argument"
     },
     {
       "id": "spain-election",
       "title": "Spain election",
       "began": "2026-10-05",
       "status": "developing",
-      "latest": "PP-Vox talks continue; Feijoo: investiture before Jan 6 'very difficult'; Sanchez caretaker stalled EU budget.",
-      "next": "Dec 23 Cortes; ~Jan 11"
+      "latest": "Dec 23 PP speaker elected with Vox votes; investiture expected week of Jan 11 (Brussels Signal).",
+      "next": "Week of Jan 11"
     },
     {
       "id": "ai-crypto-nsa",
       "title": "AI cryptanalysis / crypto",
       "began": "2026-11-30",
       "status": "developing",
-      "latest": "BTC $44,523 Dec 18 (low $42,450 Dec 16). BIP 363 numbered Dec 15; Wuille 'Waystone' Dec 17. 24 states sued CFTC over event-contract rule (eff. Feb 8).",
-      "next": "End of January proposals; Feb 8"
+      "latest": "BTC $50,258 Dec 25 (Deribit ~$10-12B Christmas expiry squeeze). Waystone optional bc1z address; no BIP/activation. CFTC event-contract rule challenged.",
+      "next": "Feb 8 CFTC rule"
     },
     {
       "id": "pakistan-reko-diq",
       "title": "Pakistan: Balochistan / Afghanistan",
       "began": "2026-12-05",
-      "status": "escalating",
-      "latest": "Dec 11 Afghan crossings stay shut. Dec 16 Pasni coastal highway attack, 10 civilians + soldier killed; BLF 'Operation Almas' phase two; army blames India.",
+      "status": "developing",
+      "latest": "No new major clash found Dec 18-25.",
       "next": "Barrick restart"
     },
     {
@@ -142,32 +134,48 @@
       "title": "Executive actions",
       "began": "2026-12-09",
       "status": "developing",
-      "latest": "Dec 11 NSPM-19 AI cyber; EO closing agencies Dec 24. Nothing new on crime compact/visa proclamation this week.",
-      "next": "State sign-ons; lawsuits"
+      "latest": "Dec 21 anthracite coal 232 tariff (100%, eff. Jan 11). Dec 23 SNAP integrity EO. Dec 24 offshoring memo (CEA 45 days, contractor options 90 days).",
+      "next": "SNAP rules ~Mar 23; Jan 11; ~Feb 7"
     },
     {
       "id": "aca-enrollment",
       "title": "ACA 2027 enrollment",
       "began": "2026-12-09",
       "status": "developing",
-      "latest": "CMS moved Jan 1 deadline to Dec 22; effectuated enrollment -21% Sep-to-Sep (KFF).",
-      "next": "Dec 22; Jan 31"
+      "latest": "Dec 22 deadline passed; CMS not publishing tallies. KFF: 2026 effectuated -12%; individual market -21%.",
+      "next": "Jan 31"
     },
     {
       "id": "farm-bill",
       "title": "Farm bill",
       "began": "2026-12-10",
-      "status": "developing",
-      "latest": "House passed 376-43 Dec 11. Senate cloture 83-6 (Dec 14), 92-7 (Dec 17); final vote unconfirmed Dec 18.",
-      "next": "Senate final; possible House re-vote"
+      "status": "resolved",
+      "latest": "Senate passed 88-9 Dec 18; signed Dec 23. SNAP cost shift delayed to Oct 2029; E15 permanent.",
+      "next": "USDA implementation"
     },
     {
       "id": "lower-courts-admin",
       "title": "Administration in lower courts",
       "began": "2026-12-04",
       "status": "developing",
-      "latest": "Dec 11 HUD mixed-status rule stayed; Dec 14 FEMA election conditions blocked; Dec 16 EOIR appeals rule blocked; arch stay sought at D.C. Cir.; Mehta USAID TRO to Dec 20.",
-      "next": "Dec 20; appeals"
+      "latest": "Dec 18 Guantanamo immigrant detention barred (Sooknanan); DOE grants ~$1.25B restored (Lin); Mehta extended USAID files TRO. Dec 21 Title X conditions blocked (Boardman).",
+      "next": "Appeals; USAID PI ~Jan 3"
+    },
+    {
+      "id": "ndaa-fy27",
+      "title": "Defense bill (NDAA FY2027)",
+      "began": "2026-12-10",
+      "status": "escalating",
+      "latest": "Senate cloture failed 56-42 Dec 20 (Dems want Iran limits); House failed 205-216. Dead this Congress; 65-year streak at risk.",
+      "next": "New bill after Jan 3"
+    },
+    {
+      "id": "senate-noms",
+      "title": "Nominations / lame duck",
+      "began": "2026-12-20",
+      "status": "developing",
+      "latest": "Dec 20: 103 confirmed en bloc 50-47; Mufarrige (FTC) rejected 47-51; Morris (Colombia) 44-54. College sports act passed 71-27, awaiting signature.",
+      "next": "Renominations to Democratic Senate after Jan 3"
     }
   ]
 }
